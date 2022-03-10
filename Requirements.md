@@ -1,6 +1,7 @@
 <details><summary>Basic requirements</summary>
-* fetch news
-* always up to date
+<ul>
+<li>fetch news</li>
+<li>always up to date</li>
 </details>
 <details><summary>Performance requirements</summary>
 * filter possibility
