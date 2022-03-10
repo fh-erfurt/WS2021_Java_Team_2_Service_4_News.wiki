@@ -8,6 +8,8 @@ Klassendiagramm - insert here
 
 Datenstrukturen mit Membervariablen
 
+![Attributes Overview](https://github.com/fh-erfurt/WS2021_Java_Team_2_Service_4_News/blob/main/doc/diagrams/attributes/attributes_in_detail.png)
+
 ### Class Message
 Contains the typical news-attributes:
 - author 
