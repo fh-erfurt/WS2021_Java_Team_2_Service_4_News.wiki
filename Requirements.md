@@ -1,3 +1,5 @@
+These requirements are described from the customer's point of view
+
 <details><summary>Basic requirements</summary>
 <ul>
 <li>fetch news</li>
