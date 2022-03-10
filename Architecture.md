@@ -4,7 +4,7 @@
 
 Klassendiagramm
 
-![Class Diagram](https://github.com/fh-erfurt/WS2021_Java_Team_2_Service_4_News/blob/main/doc/diagrams/attributes/attributes_in_detail.drawio.png)
+![Class Diagram](https://github.com/fh-erfurt/WS2021_Java_Team_2_Service_4_News/blob/main/doc/diagrams/classes/class_diagram.drawio.png)
 
 ## Attributes in Detail
 
