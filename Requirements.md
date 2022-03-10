@@ -1,1 +1,8 @@
-The system needs to be able
+- <details>
+    <summary>
+      Basic requirements
+    </summary>
+    <p>
+      a
+    </p>
+  </details>
