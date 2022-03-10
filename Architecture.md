@@ -8,6 +8,13 @@ Klassendiagramm - insert here
 
 Datenstrukturen mit Membervariablen
 
+### Class Message
+Contains the typical news-attributes:
+- author 
+- faculty 
+- title 
+- ... 
+
 ## General Architecture
 
 Bezug zu Microservice
