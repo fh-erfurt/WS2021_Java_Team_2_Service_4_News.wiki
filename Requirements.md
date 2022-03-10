@@ -2,13 +2,19 @@
 <ul>
 <li>fetch news</li>
 <li>always up to date</li>
+</ul>
 </details>
+
 <details><summary>Performance requirements</summary>
-* filter possibility
-* notifications (customized)
-* save messages
+<ul>
+<li>filter possibility</li>
+<li>notifications (customized)</li>
+<li>save messages</li>
+</ul>
 </details>
 <details><summary>Enthusiasm requirements</summary>
-* save / mark appointments (events)
+<ul>
+<li>save / mark appointments (events)</li>
+</ul>
 </details>
 
