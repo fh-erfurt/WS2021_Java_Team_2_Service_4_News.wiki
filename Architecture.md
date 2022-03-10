@@ -4,6 +4,8 @@
 
 Klassendiagramm
 
+![Class Diagram](https://github.com/fh-erfurt/WS2021_Java_Team_2_Service_4_News/blob/main/doc/diagrams/classes/class_diagram.drawio.png)
+
 ## Attributes in Detail
 
 Datenstrukturen mit Membervariablen
