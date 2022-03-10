@@ -23,3 +23,5 @@ The image class is a simple class, which contains the picture in byte and a Stri
 ## General Architecture
 
 Bezug zu Microservice
+![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/51031065/157706833-c278e940-b18e-48c6-85fc-c531bbd28ea2.png)
+
