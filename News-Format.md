@@ -1,1 +1,1 @@
-descripe news format here
+describe news format here
